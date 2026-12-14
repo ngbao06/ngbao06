@@ -1,31 +1,27 @@
-<div align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Open+to+Internship+Opportunities" alt="Typing SVG" />
-
-</div>
-
 <h2 align="center">
     Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30"><br>
     <br>
-    I'm Bao Nguyen, Backend Developer 💻<br> <br>
+    I'm Bao Nguyen<br> <br>
     <img src="https://media.giphy.com/media/VTtANKl0beDFQRLDTh/giphy.gif" alt="Coder GIF" width="350">
 </h2> 
 
 
 ## 🚀 About Me
 
-- 3rd-year Software Engineering student at Ton Duc Thang University (TDTU).
+- 3rd-year Software Engineering student at Ton Duc Thang University, Ho Chi Minh City (TDTU).
 - Passionate about **Backend Development**, **System Architecture**, and building scalable web applications.
-- Currently looking for **Internship Opportunities** to gain real-world industry experience.*
+<!-- - Currently looking for **Internship Opportunities** to gain real-world industry experience.* -->
 
 
 ## 🛠️ Technologies and Tools I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,nodejs,python,spring,express" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=java,nodejs,spring,express,react,tailwind,vite,postgres,mongodb,redis,docker,git,github,vscode" alt="Programming Languages" />
 </p>
 
-<p align="center">
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=ngbao06&layout=compact)](https://github.com/stats-organization/github-stats-extended)  
+
+<!-- <p align="center">
   <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="Frontend" />
 </p>
 
@@ -34,15 +30,15 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman" alt="Tools" />
-</p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode" alt="Tools" />
+</p> -->
 
 ## 📌 Featured Project
-<!-- <a href="https://github.com/ngbao06/AERO-SOA">
+<!-- <a href="https://github.com/ngbao06/AERO_SOA">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ngbao06&repo=AERO-SOA&theme=buefy" />
-</a>
-
-<a href="https://github.com/ngbao06/github-readme-stats">
+</a> -->
+  [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=ngbao06&repo=AERO_SOA&show_owner=true&show=prs_authored,prs_reviewed,prs_commented)](https://github.com/ngbao06/AERO_SOA)
+<!-- <a href="https://github.com/ngbao06/github-readme-stats">
 <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngbao06&layout=compact&theme=buefy&hide_border=true" /></a> -->
 
 ## 🌱 I Am Currently Learning...
@@ -50,7 +46,7 @@
 - **Backend Core:** Design Patterns, System Design, Microservices, and Database Optimization.
 - **Java & Spring:** Advanced Java, Spring Boot, Spring Security, and JWT.
 - **Node.js & Express:** Advanced Express.js, TypeScript, and RESTful APIs.
-- **DevOps & Cloud:** Docker, CI/CD, and AWS/GCP basics.
+- **DevOps & Cloud:** Docker, CI/CD, and AWS basics.
 - **Testing:** Unit testing with JUnit/Mockito and Jest.
 
 <h2 align="left">📬 Let's get connected:</h2>
@@ -66,7 +62,7 @@
   </a> -->
 
   <a href="https://www.facebook.com/ng.baoo.1012/">
-    <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://img.shields.io/badge/Facebook-Add-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
 
 </div>
