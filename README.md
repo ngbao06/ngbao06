@@ -18,12 +18,12 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=java,nodejs,spring,express,react,tailwind,vite,postgres,mongodb,redis,docker,git,github,vscode" alt="Skills" height="42" />
-    </td>
-    <td align="center">
       <a href="https://github.com/stats-organization/github-stats-extended">
         <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ngbao06&layout=compact" alt="Top Languages" />
       </a>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=java,nodejs,spring,express,react,tailwind,vite,postgres,mongodb,redis,docker,git,github,vscode" alt="Skills" height="42" />
     </td>
   </tr>
 </table>
@@ -47,6 +47,12 @@
 <p align="center">
   <a href="https://github.com/ngbao06/AERO_SOA">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=ngbao06&repo=AERO_SOA&show_owner=true&show=prs_authored,prs_reviewed,prs_commented" alt="AERO_SOA Readme Card" />
+  </a>
+  <!-- <a href="https://github.com/ngbao06/AERO_SOA">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ngbao06&repo=Full-stack&show_owner=true&show=prs_authored,prs_reviewed,prs_commented" alt="AERO_SOA Readme Card" />
+  </a>
+  <a href="https://github.com/ngbao06/AERO_SOA">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ngbao06&repo=DuAnCNTT&show_owner=true&show=prs_authored,prs_reviewed,prs_commented" alt="AERO_SOA Readme Card" /> -->
   </a>
 </p>
 <!-- <a href="https://github.com/ngbao06/github-readme-stats">
@@ -80,7 +86,7 @@
 
 ---
 
-<!-- <div align="center">
+ <div align="center">
 
   <img src="https://komarev.com/ghpvc/?username=ngbao06&style=for-the-badge&color=2563eb" alt="Profile Views" />
 
