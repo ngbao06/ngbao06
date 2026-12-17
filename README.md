@@ -15,11 +15,18 @@
 
 ## 🛠️ Technologies and Tools I use
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,nodejs,spring,express,react,tailwind,vite,postgres,mongodb,redis,docker,git,github,vscode" alt="Programming Languages" />
-</p>
-
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=ngbao06&layout=compact)](https://github.com/stats-organization/github-stats-extended)  
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=java,nodejs,spring,express,react,tailwind,vite,postgres,mongodb,redis,docker,git,github,vscode" alt="Skills" height="42" />
+    </td>
+    <td align="center">
+      <a href="https://github.com/stats-organization/github-stats-extended">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ngbao06&layout=compact" alt="Top Languages" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <!-- <p align="center">
   <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="Frontend" />
@@ -37,7 +44,11 @@
 <!-- <a href="https://github.com/ngbao06/AERO_SOA">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ngbao06&repo=AERO-SOA&theme=buefy" />
 </a> -->
-  [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=ngbao06&repo=AERO_SOA&show_owner=true&show=prs_authored,prs_reviewed,prs_commented)](https://github.com/ngbao06/AERO_SOA)
+<p align="center">
+  <a href="https://github.com/ngbao06/AERO_SOA">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ngbao06&repo=AERO_SOA&show_owner=true&show=prs_authored,prs_reviewed,prs_commented" alt="AERO_SOA Readme Card" />
+  </a>
+</p>
 <!-- <a href="https://github.com/ngbao06/github-readme-stats">
 <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngbao06&layout=compact&theme=buefy&hide_border=true" /></a> -->
 
@@ -85,14 +96,14 @@
 </div>
 
 <!--
-**ngbao06/ngbao06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ngbao06/ngbao06** is a ✨ _special_ ✨ repository because this `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+- 🔭 I'm currently working on ...
+- 🌱 I'm currently learning ...
+- 👯 I'm looking to collaborate with other developers
+- 🤔 I'm looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
